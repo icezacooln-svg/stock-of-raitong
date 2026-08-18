@@ -1,0 +1,10 @@
+{
+  "name": "Remix Stock of Raitong Organics Farm",
+  "description": "ระบบตัดสต็อกและจัดการกระบวนการผลิตโรงงานแปรรูปเกษตรอินทรีย์ ตั้งแต่รับเข้าวัตถุดิบและบรรจุภัณฑ์ บดแป้ง ผสมสูตรพาสต้า ตัดสต็อกผลิต และเบิกขายสินค้าสำเร็จรูป พร้อมระบบแจ้งเตือนสต็อกต่ำและรายงานสรุปผลผลิตรายเดือน",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
